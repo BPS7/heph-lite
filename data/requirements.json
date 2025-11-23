@@ -1,0 +1,14 @@
+[
+    {
+        "id": "REQ-001",
+        "description": "The system shall allow users to log in with a valid username and password. The system shall lock the account after 3 failed attempts."
+    },
+    {
+        "id": "REQ-002",
+        "description": "The system shall allow logged-in users to change their password. The new password must meet complexity requirements (min 8 chars, 1 uppercase, 1 number)."
+    },
+    {
+        "id": "REQ-003",
+        "description": "The system shall send a password reset email when a user requests password recovery. The reset link shall expire after 24 hours."
+    }
+]
